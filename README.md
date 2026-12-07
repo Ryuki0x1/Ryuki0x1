@@ -8,7 +8,7 @@
 
 <!-- 2. Clean Monochrome Contact & Portfolio Links (Phone/Gmail Omitted Intentionally) -->
 <p align="center">
-  <a href="https://saishravan.me">Portfolio</a>
+  <a href="https://saishravan.me"><img src="https://img.shields.io/badge/Portfolio-saishravan.me-0D1117?style=flat-square" alt="Portfolio saishravan.me" /></a>
   <a href="https://www.linkedin.com/in/ncsaishravan/">
     <img src="https://img.shields.io/badge/LinkedIn-ncsaishravan-0D1117?style=flat-square&amp;logo=linkedin&amp;logoColor=F2F2F3" alt="LinkedIn" />
   </a>
