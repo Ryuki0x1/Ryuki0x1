@@ -39,14 +39,9 @@ I build AI agents, automation workflows, and web tools that connect product idea
 
 ### Languages, Stacks & Infrastructure
 
-<!-- Core Languages & Platforms (Theme-Aware via <picture>) -->
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&amp;perline=15&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&amp;perline=15&amp;theme=light" alt="Core Languages and Infrastructure Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&amp;perline=15&amp;theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS, React, Vite, Tailwind, Cloudflare, SQLite, Linux, Docker, Git, GitHub, and VS Code" />
 </p>
-
 
 **AI & agents:** LangGraph · LangChain · MCP · local inference  
 **Automation:** n8n · Chatwoot · webhooks · Tailscale  
