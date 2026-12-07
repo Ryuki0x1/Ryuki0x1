@@ -9,16 +9,16 @@
 <!-- 2. Clean Monochrome Contact & Portfolio Links (Phone/Gmail Omitted Intentionally) -->
 <p align="center">
   <a href="https://saishravan.me">
-    <img src="https://img.shields.io/badge/Portfolio-saishravan.me-0D1117?style=flat-square&logo=vercel&logoColor=F2F2F3" alt="Portfolio saishravan.me" />
+    <img src="https://img.shields.io/badge/Portfolio-saishravan.me-0D1117?style=flat-square&amp;logo=vercel&amp;logoColor=F2F2F3" alt="Portfolio saishravan.me" />
   </a>
   <a href="https://www.linkedin.com/in/ncsaishravan/">
-    <img src="https://img.shields.io/badge/LinkedIn-ncsaishravan-0D1117?style=flat-square&logo=linkedin&logoColor=F2F2F3" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-ncsaishravan-0D1117?style=flat-square&amp;logo=linkedin&amp;logoColor=F2F2F3" alt="LinkedIn" />
   </a>
   <a href="mailto:saishravannc@proton.me">
-    <img src="https://img.shields.io/badge/ProtonMail-saishravannc%40proton.me-0D1117?style=flat-square&logo=protonmail&logoColor=F2F2F3" alt="ProtonMail" />
+    <img src="https://img.shields.io/badge/ProtonMail-saishravannc%40proton.me-0D1117?style=flat-square&amp;logo=protonmail&amp;logoColor=F2F2F3" alt="ProtonMail" />
   </a>
   <a href="https://huggingface.co/ryuki0x1">
-    <img src="https://img.shields.io/badge/Hugging%20Face-ryuki0x1-0D1117?style=flat-square&logo=huggingface&logoColor=F2F2F3" alt="Hugging Face" />
+    <img src="https://img.shields.io/badge/Hugging%20Face-ryuki0x1-0D1117?style=flat-square&amp;logo=huggingface&amp;logoColor=F2F2F3" alt="Hugging Face" />
   </a>
 </p>
 
@@ -42,8 +42,8 @@ I build AI agents, automation workflows, and web tools that connect product idea
 <!-- Core Languages & Platforms (Theme-Aware via <picture>) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&perline=15&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&perline=15&theme=light" alt="Core Languages and Infrastructure Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&amp;perline=15&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,vite,tailwind,cloudflare,sqlite,linux,docker,git,github,vscode&amp;perline=15&amp;theme=light" alt="Core Languages and Infrastructure Stack" />
   </picture>
 </p>
 
