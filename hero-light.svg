@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" fill="none">
+  <title>N C Sai Shravan — s.AI GitHub Profile Banner (Light)</title>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="840" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="60%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <linearGradient id="silver-light-1" x1="420" y1="-20" x2="860" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0" />
+      <stop offset="48%" stop-color="#94a3b8" stop-opacity="0.22" />
+      <stop offset="78%" stop-color="#cbd5e1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="839" height="183" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect width="840" height="184" fill="url(#bg-light)" />
+
+    <path
+      d="M360 198 C465 118, 535 150, 625 78 C695 22, 765 56, 855 -10 L860 198 Z"
+      fill="url(#silver-light-1)"
+    />
+    <path
+      d="M445 196 C525 148, 595 96, 680 112 C748 124, 792 66, 854 32"
+      stroke="rgba(100,116,139,0.28)"
+      stroke-width="2.2"
+      stroke-linecap="round"
+    />
+
+    <g transform="translate(34, 44)">
+      <rect x="0" y="0" width="60" height="60" rx="13" fill="#0b0d12" />
+      <g transform="translate(6, 6) scale(0.1875)">
+        <path
+          d="M150 76C150 61.6 135.8 52 112 52C85.5 52 68 64.5 68 84C68 104 86 113 114 119C142 125 160 135 160 160C160 183.5 140 198 110 198C83 198 66 186 64 168"
+          stroke="#f8fafc"
+          stroke-width="22"
+          stroke-linecap="round"
+        />
+        <circle cx="196" cy="186" r="14" fill="#7DD3FC" />
+      </g>
+    </g>
+
+    <text x="114" y="66" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">
+      N C Sai Shravan<tspan fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" dx="10">@Ryuki0x1</tspan>
+    </text>
+    <text x="114" y="92" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+      AI Automation &amp; GTM Systems Engineer · Agentic Workflows, MCP &amp; Edge Prototyping
+    </text>
+
+    <line x1="34" y1="128" x2="806" y2="128" stroke="rgba(15,23,42,0.08)" />
+    <text x="34" y="156" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      saishravan.me<tspan fill="#64748b" dx="18">LANGGRAPH · MCP · CLOUDFLARE EDGE · SELF-HOSTED N8N · BENGALURU</tspan>
+    </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="183" rx="14" stroke="rgba(15,23,42,0.1)" />
+</svg>
